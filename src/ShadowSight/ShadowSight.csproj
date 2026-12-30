@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\..\build\Client.props" />
+  <PropertyGroup>
+    <AssemblyName>ShadowSight</AssemblyName>
+    <RootNamespace>ShadowSight</RootNamespace>
+  </PropertyGroup>
+</Project>

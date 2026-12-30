@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\..\build\Client.props" />
+  <PropertyGroup>
+    <AssemblyName>ShadowSight.FikaSync</AssemblyName>
+    <RootNamespace>ShadowSight.FikaSync</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ShadowSight\ShadowSight.csproj" Private="false" />
+    <Reference Include="$(FikaCore)" Private="false" />
+  </ItemGroup>
+</Project>
