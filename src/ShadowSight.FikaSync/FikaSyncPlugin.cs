@@ -36,7 +36,7 @@ namespace ShadowSight.FikaSync
         }
     }
 
-    [BepInPlugin("com.euphoria.shadowsight.fikasync", "Euphoria-ShadowSightFikaSync", Plugin.Version)]
+    [BepInPlugin("com.iieuphoria.shadowsight.fikasync", "Euphoria-ShadowSightFikaSync", Plugin.Version)]
     [BepInDependency(Plugin.Guid)]
     [BepInDependency("com.fika.core")]
     public class FikaSyncPlugin : BasePlugin

@@ -6,7 +6,7 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <RestoreConfigFile>$(MSBuildThisFileDirectory)nuget.config</RestoreConfigFile>
     <!-- One version for both plugins. Keep Plugin.Version in Plugin.cs the same. -->
-    <Version>5.1.0</Version>
+    <Version>5.1.1</Version>
     <!-- Fika.Core.dll of the Fika release you build for. Not part of this repository. -->
     <FikaCore Condition="'$(FikaCore)' == ''">$(MSBuildThisFileDirectory)refs\Fika.Core.dll</FikaCore>
   </PropertyGroup>

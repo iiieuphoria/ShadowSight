@@ -28,7 +28,7 @@ With SAIN installed, SAIN still owns time of day, weather, pose, hearing and fla
 
 No server mod. No changes to SAIN, COMET or ORBIT files. The mod opens no network connections of its own. The Fika part only sends your foliage value to the raid host through Fika.
 
-**Uninstall:** delete `BepInEx/plugins/ShadowSight` and the two `com.euphoria.shadowsight*.cfg` files in `BepInEx/config`.
+**Uninstall:** delete `BepInEx/plugins/ShadowSight` and the two `com.iieuphoria.shadowsight*.cfg` files in `BepInEx/config`.
 
 ## Build
 

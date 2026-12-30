@@ -14,8 +14,8 @@ namespace ShadowSight
     [BepInDependency(ModCompat.CometGuid, BepInDependency.DependencyFlags.SoftDependency)]
     public class Plugin : BasePlugin
     {
-        public const string Guid = "com.euphoria.shadowsight";
-        public const string Version = "5.1.0";
+        public const string Guid = "com.iieuphoria.shadowsight";
+        public const string Version = "5.1.1";
 
         internal static new ManualLogSource Log;
         public static readonly Tuning Tuning = new Tuning();
